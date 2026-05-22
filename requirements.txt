@@ -1,0 +1,5 @@
+Pandas:     1.5.3
+NumPy:      1.23.5
+Scikit-Learn: 1.7.2
+XGBoost:    3.2.0
+Matplotlib: 3.10.8
